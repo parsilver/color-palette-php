@@ -30,6 +30,7 @@ A powerful PHP library for extracting color palettes from images and generating 
 - [Troubleshooting & FAQ](#troubleshooting--faq)
 - [Testing](#testing)
 - [Contributing](#contributing)
+- [Support this project](#support-this-project)
 - [License](#license)
 
 ## Features
@@ -788,6 +789,10 @@ Please see [CONTRIBUTING](CONTRIBUTING.md) for details.
 ## Security Vulnerabilities
 
 Please review [our security policy](https://github.com/parsilver/color-palette-php/security/policy) on how to report security vulnerabilities.
+
+## Support this project
+
+Color Palette PHP is free and MIT-licensed, and it stays that way: every feature is available to everyone. If it saves you work, you can [sponsor its maintainer on GitHub](https://github.com/sponsors/parsilver). Sponsorship is optional, buys no special features, and simply helps pay for the time spent on fixes, releases and answering issues. Stars, bug reports and pull requests help just as much.
 
 ## Credits
 
