@@ -792,7 +792,7 @@ Please review [our security policy](https://github.com/parsilver/color-palette-p
 
 ## Support this project
 
-Color Palette PHP is free and MIT-licensed, and it stays that way: every feature is available to everyone. It is maintained in spare time. If it saves you work, you can [sponsor its maintainer on GitHub](https://github.com/sponsors/parsilver). Sponsorship is optional, buys no special features, and simply helps pay for the time spent on fixes, releases and answering issues. Stars, bug reports and pull requests help just as much.
+Color Palette PHP is free and MIT-licensed, and it stays that way: every feature is available to everyone. If it saves you work, you can [sponsor its maintainer on GitHub](https://github.com/sponsors/parsilver). Sponsorship is optional, buys no special features, and simply helps pay for the time spent on fixes, releases and answering issues. Stars, bug reports and pull requests help just as much.
 
 ## Credits
 
